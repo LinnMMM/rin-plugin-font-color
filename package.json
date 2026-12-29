@@ -1,0 +1,10 @@
+{
+  "name": "rin-plugin-font-color",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@openrin/plugin-kernel": "latest",
+    "vue": "^3.4.0"
+  }
+}

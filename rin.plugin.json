@@ -1,0 +1,16 @@
+{
+  "manifestVersion": 2,
+  "id": "font-color",
+  "kind": "plugin",
+  "name": "Font Color",
+  "description": "在文章编辑器中自定义局部字体颜色",
+  "version": "1.0.0",
+  "defaultEnabled": true,
+  "admin": "./src/admin.ts",
+  "i18n": {
+    "zh-CN": {
+      "name": "字体颜色",
+      "description": "在文章编辑器中自定义局部字体颜色"
+    }
+  }
+}
